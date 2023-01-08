@@ -1,0 +1,113 @@
+.container-three .large-card {
+  width: 35vw;
+  height: 35vh;
+  background-color: white;
+  border-radius: 2vw;
+  display: flex;
+  flex-direction: column;
+}
+
+.large-card .large-card-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 0.3vh solid #f8f8f9;
+
+  padding: 1vh 2vw;
+  font-family: var(--primary-font);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.large-card-header .box-right {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1vw;
+}
+
+.large-card-header .image {
+  width: 2vw;
+}
+
+.large-card-header .title {
+  color: #3f3f55;
+  font-size: 1.2vw;
+}
+
+.large-card-header .charges-count {
+  padding: 0 1vw;
+  border-radius: 1vw;
+  font-size: 1.3vw;
+}
+
+.large-card-header .charges-count-overdue {
+  color: #971d1d;
+  background-color: #ffefef;
+}
+
+.large-card-header .charges-count-paid {
+  color: #1fa7af;
+  background-color: #eef6f6;
+}
+
+.large-card .large-card-subheader {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  white-space: nowrap;
+
+  padding: 1.5vh 2vw;
+  border-bottom: 0.3vh solid #f8f8f9;
+
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.1vw;
+  color: #3f3f55;
+}
+
+.large-card .client {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.9vw;
+  color: #6e6e85;
+
+  padding: 1.1vh 2vw;
+
+  border-bottom: 0.3vh solid #f8f8f9;
+}
+
+.large-card .slot {
+  display: flex;
+  justify-content: left;
+  width: 10vw;
+  white-space: nowrap;
+}
+
+.large-card-button {
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.5vw;
+  color: var(--buttons);
+  align-self: center;
+  text-decoration-line: underline;
+  cursor: pointer;
+  transform: scale(0.9);
+  padding: 0.5vh;
+}
+
+.large-card-button:hover {
+  transform: scale(1);
+}

@@ -1,0 +1,109 @@
+.container-two .high-card {
+  width: 23vw;
+  height: 41vh;
+  background-color: white;
+  border-radius: 2vw;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.high-card .high-card-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+
+  border-bottom: 0.3vh solid #f8f8f9;
+  padding: 1vw;
+  font-family: var(--primary-font);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.high-card-header .title {
+  color: #3f3f55;
+  font-size: 1.2vw;
+}
+
+.high-card-header .charges-count {
+  padding: 0 1vw;
+  border-radius: 1vw;
+  font-size: 1.3vw;
+}
+
+.high-card-header .charges-count-pendding {
+  color: #c5a605;
+  background-color: #fcf6dc;
+}
+
+.high-card-header .charges-count-paid {
+  color: #1fa7af;
+  background-color: #eef6f6;
+}
+
+.high-card-header .charges-count-overdue {
+  color: #971d1d;
+  background-color: #ffefef;
+}
+
+.high-card .high-card-subheader {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  white-space: nowrap;
+
+  padding: 2vh 1.8vw;
+  border-bottom: 0.3vh solid #f8f8f9;
+
+  font-family: var(--secondary-font);
+
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.2vw;
+  color: #3f3f55;
+}
+
+.high-card .client {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.9vw;
+  color: #6e6e85;
+
+  padding: 1.5vh 1.8vw;
+  gap: 1vw;
+
+  border-bottom: 0.3vh solid #f8f8f9;
+}
+
+.high-card .slot {
+  display: flex;
+  justify-content: left;
+  width: 6.5vw;
+  white-space: nowrap;
+}
+
+.high-card-button {
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.4vw;
+  color: var(--buttons);
+  align-self: center;
+  text-decoration-line: underline;
+  cursor: pointer;
+  transform: scale(0.9);
+  padding: 0.5vh;
+}
+
+.high-card-button:hover {
+  transform: scale(1);
+}

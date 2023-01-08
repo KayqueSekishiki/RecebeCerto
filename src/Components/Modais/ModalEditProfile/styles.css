@@ -1,0 +1,152 @@
+.modal-edit-profile {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(145, 154, 150, 0.3);
+  backdrop-filter: blur(2px);
+
+  z-index: 2;
+}
+
+.modal-edit-profile .edit-profile-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1vw;
+  padding: 5vh 3vw 3vh 3vw;
+  background-color: white;
+}
+
+.modal-edit-profile .close {
+  position: absolute;
+  top: 4vh;
+  right: 2.5vw;
+  width: 1.5vw;
+  cursor: pointer;
+}
+
+.modal-edit-profile .title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: var(--primary-font);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 2vw;
+  color: #343447;
+  margin-bottom: 3vh;
+}
+
+.modal-edit-profile .edit-profile-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2vh;
+}
+
+.edit-profile-form .modal-input {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5vh;
+}
+
+.modal-edit-profile .input-name {
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1vw;
+}
+
+.modal-edit-profile .input {
+  width: 25vw;
+  height: 5vh;
+  border: 0.1vw solid #d0d5dd;
+  border-radius: 0.5vw;
+  padding: 1vw;
+  font-family: var(--tertiary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1vw;
+  color: #667085;
+  box-shadow: 0px 1px 2px rgba(16, 24, 40, 0.05);
+}
+
+.modal-edit-profile .double-input-container {
+  width: 25vw;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.double-input-container .input {
+  width: 12vw;
+  height: 5vh;
+  border: 0.1vw solid #d0d5dd;
+  border-radius: 0.5vw;
+  padding: 1vh 1vw;
+  font-family: var(--tertiary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1vw;
+  color: #667085;
+}
+
+.modal-edit-profile .input-error,
+.modal-edit-profile .double-input-container .input-error {
+  border: 0.1vw solid #e70000;
+}
+
+.modal-edit-profile .password-eye {
+  position: absolute;
+  top: 4vh;
+  right: 1vw;
+  width: 1.8vw;
+  cursor: pointer;
+}
+
+.modal-edit-profile .apply-btn {
+  background-color: var(--buttons);
+  padding: 0.5vh 3vw;
+  border-radius: 0.6vw;
+
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1vw;
+  color: #f8f8f9;
+  border: none;
+
+  cursor: pointer;
+}
+
+.modal-edit-profile .error-box {
+  max-width: 25vw;
+  height: 1vh;
+  font-family: var(--tertiary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.9vw;
+  color: #e70000;
+}
+
+.modal-edit-profile .double-input-container .error-box {
+  max-width: 13vw;
+  height: 1vh;
+  font-family: var(--tertiary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.8vw;
+  color: #e70000;
+}

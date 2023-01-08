@@ -1,0 +1,57 @@
+.container-login {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+}
+
+.container-login-left {
+  width: 40%;
+  background-image: url("../../Assets/Background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+@media screen and (max-width: 690px) {
+  .container-login-left {
+    display: none;
+  }
+}
+
+.show-psswd-icon {
+  position: absolute;
+  top: 4vh;
+  right: 1vw;
+  cursor: pointer;
+}
+
+.span-forgot-password {
+  position: absolute;
+  top: -0.5vh;
+  right: 0;
+
+  text-decoration: underline;
+  color: var(--buttons);
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.container-span-redirect-login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.8rem;
+}
+
+@media screen and (max-width: 690px) {
+  .container-span-redirect-login {
+    font-size: 1.2rem;
+    max-width: 100vw;
+  }
+}

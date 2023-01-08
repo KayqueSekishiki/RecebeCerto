@@ -1,0 +1,35 @@
+.container-popup {
+  position: absolute;
+  top: 83vh;
+  right: 9vw;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 1vw;
+  padding: 2vh;
+  box-shadow: 0px 4px 42px rgba(0, 0, 0, 0.25);
+  border-radius: 0.8vw;
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.2vw;
+}
+
+.container-popup.success {
+  background-color: #c3d4fe;
+  color: #243f80;
+}
+
+.container-popup.fail {
+  color: #ae1100;
+  background-color: #f2d6d0;
+}
+
+.container-popup img {
+  width: 1.5vw;
+}
+
+.container-popup .close-button {
+  width: 1vw;
+  cursor: pointer;
+}

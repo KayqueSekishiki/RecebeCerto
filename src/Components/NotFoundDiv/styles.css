@@ -1,0 +1,47 @@
+.not-found {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.big-icon {
+    width: 80%;
+    margin-top: -26%;
+    margin-right: 5%;
+}
+
+.small-icon {
+    width: 20%;
+}
+
+.container-small-icon {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    padding-right: 24%;
+}
+
+.not-found-text {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 28px;
+    text-align: center;
+
+    color: #F08889;
+}
+
+.container-last-text {
+    display: flex;
+    width: 80%;
+    justify-content: center;
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 24px;
+    text-align: center;
+
+
+    color: #9B9BB2;
+}

@@ -1,0 +1,43 @@
+.container-one .small-card {
+  width: 23vw;
+  height: 8vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+  border-radius: 2vw;
+}
+
+.small-card img {
+  width: 2.5vw;
+}
+
+.small-card-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  font-family: var(--primary-font);
+  font-style: normal;
+  font-weight: 700;
+  color: #3f3f55;
+}
+
+.small-card-info .title {
+  font-size: 1.2vw;
+}
+
+.small-card-info .value {
+  font-size: 1.6vw;
+}
+
+.card-paid {
+  background-color: #eef7f7;
+}
+.card-overdue {
+  background-color: #ffefef;
+}
+.card-pendding {
+  background-color: #fcf6dc;
+}

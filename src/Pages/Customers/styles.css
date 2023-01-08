@@ -1,0 +1,227 @@
+.container-customers {
+  width: 100vw;
+  display: flex;
+  flex-direction: row;
+
+  background-color: #f8f8f9;
+}
+
+.container-customers .container-main {
+  width: 90vw;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5vh 9vw 2.5vh;
+  gap: 2vh;
+}
+
+.container-customers .container-one {
+  height: 8vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container-customers .leftside {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1vw;
+}
+
+.container-customers .leftside .image {
+  width: 2.5vw;
+}
+
+.container-customers .leftside .title {
+  font-family: var(--primary-font);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.6vw;
+  color: #3f3f55;
+}
+
+.container-customers .rightside {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+}
+
+.container-customers .rightside .add-customer-btn {
+  padding: 0.5vh 2vw;
+  background-color: var(--buttons);
+
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.4vw;
+  color: #f8f8f9;
+
+  border-radius: 0.8vw;
+  cursor: pointer;
+}
+
+.container-customers .rightside .filter {
+  padding: 0.7vh 0.4vw;
+  background-color: #ffffff;
+  width: 2.5vw;
+  border-radius: 0.5vw;
+  cursor: pointer;
+}
+
+.container-customers .rightside .input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.container-customers .rightside .input-container .input {
+  width: 22vw;
+  height: 5vh;
+  padding-left: 1vw;
+
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.2vw;
+  color: #747488;
+  border: none;
+  border-radius: 0.8vw;
+}
+
+.container-customers .rightside .input-container .icon {
+  position: absolute;
+  right: 1vw;
+  width: 1.7vw;
+  cursor: pointer;
+}
+
+.container-customers .container-two {
+  height: 75vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2vw;
+
+  background-color: #ffffff;
+  border-radius: 2vw;
+}
+
+.container-customers .container-two-header {
+  height: 8vh;
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.3vw;
+  color: #3f3f55;
+
+  padding-right: 0.8rem;
+  border-bottom: 0.2vh solid #eff0f6;
+}
+
+.container-customers .container-two-header :first-child .image {
+  width: 1.1vw;
+}
+
+.container-customers .customer-list {
+  overflow-y: auto;
+}
+
+.container-customers .customer {
+  display: flex;
+  align-items: center;
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.1vw;
+  color: #747488;
+  gap: 1vw;
+  border-bottom: 0.2vh solid #eff0f6;
+}
+
+.container-customers .container-two .slot {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  height: 7vh;
+}
+
+.container-customers .container-two .slot--name {
+  width: 11vw;
+  gap: 0.5vw;
+  cursor: pointer;
+}
+
+.container-customers .container-two .slot--cpf {
+  width: 10vw;
+}
+
+.container-customers .container-two .slot--email {
+  width: 12vw;
+  overflow: auto;
+}
+
+.container-customers .container-two .slot--phone {
+  width: 10vw;
+}
+
+.container-customers .container-two .slot--status {
+  width: 8vw;
+}
+
+.container-customers .container-two .slot--create-charge {
+  width: 9vw;
+}
+
+.container-charges .container-two .status-all {
+  width: 6vw;
+  display: flex;
+  justify-content: center;
+  font-weight: 600;
+  border-radius: 1vw;
+}
+
+.defaulter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10rem;
+  border-radius: 10rem;
+  color: #971d1d;
+  background: #ffefef;
+}
+
+.container-customers .container-two .status--paid {
+  color: #1fa7af;
+  background: #eef6f6;
+}
+
+.inDay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10rem;
+  border-radius: 10rem;
+  color: #1fa7af;
+  background: #eef6f6;
+}
+
+.container-customers .container-two .slot-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.container-customers .container-two .slot-button .image {
+  width: 2vw;
+}
+
+.container-customers .container-two .slot-button .span {
+  font-size: 0.9vw;
+  color: var(--buttons);
+}

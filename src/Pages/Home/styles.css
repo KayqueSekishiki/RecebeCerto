@@ -1,0 +1,36 @@
+.container-home {
+  width: 100vw;
+  display: flex;
+  flex-direction: row;
+
+  background-color: #f8f8f9;
+}
+
+.container-home .container-main {
+  width: 90vw;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5vh 9vw 2.5vh;
+  gap: 2vh;
+}
+
+.container-home .container-one {
+  height: 8vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container-home .container-two {
+  height: 41vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container-home .container-three {
+  height: 35vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

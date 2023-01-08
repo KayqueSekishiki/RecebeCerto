@@ -1,0 +1,39 @@
+.modal-success {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(145, 154, 150, 0.3);
+  backdrop-filter: blur(2px);
+
+  z-index: 2;
+}
+
+.modal-success .modal-success-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5vh;
+  border-radius: 1vw;
+  padding: 20vh 5vw 20vh 5vw;
+  background-color: white;
+}
+
+.modal-success .success {
+  width: 8vw;
+}
+
+.modal-success .title {
+  font-family: var(--primary-font);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 2vw;
+  color: #343447;
+  margin-bottom: 3vh;
+}

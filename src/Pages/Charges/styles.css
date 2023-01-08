@@ -1,0 +1,232 @@
+.container-charges {
+  width: 100vw;
+  display: flex;
+  flex-direction: row;
+
+  background-color: #f8f8f9;
+}
+
+.container-charges .container-main {
+  width: 90vw;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5vh 9vw 2.5vh;
+  gap: 2vh;
+}
+
+.container-charges .container-one {
+  height: 8vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container-charges .leftside {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1vw;
+}
+
+.container-charges .leftside .image {
+  width: 2.5vw;
+}
+
+.container-charges .leftside .title {
+  font-family: var(--primary-font);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.6vw;
+  color: #3f3f55;
+}
+
+.container-charges .rightside {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+}
+
+.container-charges .rightside .filter {
+  padding: 0.7vh 0.4vw;
+  background-color: #ffffff;
+  width: 2.5vw;
+  border-radius: 0.5vw;
+  cursor: pointer;
+}
+
+.container-charges .rightside .input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.container-charges .rightside .input-container .input {
+  width: 22vw;
+  height: 5vh;
+  padding-left: 1vw;
+
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.2vw;
+  color: #747488;
+  border: none;
+  border-radius: 0.8vw;
+}
+
+.container-charges .rightside .input-container .icon {
+  position: absolute;
+  right: 1vw;
+  width: 1.7vw;
+  cursor: pointer;
+}
+
+.container-charges .container-two {
+  height: 75vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2vw;
+
+  background-color: #ffffff;
+  border-radius: 2vw;
+}
+
+.container-charges .container-two-header {
+  height: 8vh;
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.2vw;
+  color: #3f3f55;
+
+  padding-right: 0.8rem;
+  border-bottom: 0.3vh solid #eff0f6;
+}
+
+.container-charges .container-two-header :first-child,
+.container-charges .container-two-header :nth-child(2) {
+  cursor: pointer;
+}
+
+.container-charges .container-two-header :first-child .image,
+.container-charges .container-two-header :nth-child(2) .image {
+  width: 1.1vw;
+}
+
+.container-charges .container-two-hero {
+  overflow-y: auto;
+}
+
+.container-charges .charges {
+  display: flex;
+  align-items: center;
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1vw;
+  color: #747488;
+  border-bottom: 0.3vh solid #eff0f6;
+  gap: 1vw;
+  cursor: pointer;
+}
+
+.container-charges .container-two .slot {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  height: 7vh;
+}
+
+.container-charges .container-two .slot--name {
+  width: 10vw;
+  gap: 0.5vw;
+}
+
+.container-charges .container-two .slot--charge-id {
+  width: 6vw;
+  gap: 0.5vw;
+}
+
+.container-charges .container-two .slot--value {
+  width: 7.5vw;
+}
+
+.container-charges .container-two .slot--expiration-date {
+  width: 8vw;
+}
+
+.container-charges .container-two .slot--status {
+  width: 6.5vw;
+}
+
+.container-charges .container-two .slot--description {
+  width: 16vw;
+}
+
+.container-charges .container-two .slot--ghost {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 5vw;
+  font-size: 0.8vw;
+  margin-right: 2vw;
+}
+
+.container-charges .container-two .slot--ghost .slot-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  gap: 0.5vh;
+  padding: 1vh 0;
+}
+
+.container-charges .container-two .slot--ghost .image {
+  width: 1.2vw;
+}
+
+.container-charges .container-two .slot--ghost .span--edit {
+  color: #747488;
+}
+
+.container-charges .container-two .slot--ghost .span--delete {
+  color: #ae1100;
+}
+
+.container-charges .container-two .status-all {
+  width: 6vw;
+  display: flex;
+  justify-content: center;
+  font-weight: 600;
+  border-radius: 1vw;
+}
+
+.container-charges .container-two .status--overdue {
+  color: #971d1d;
+  background: #ffefef;
+}
+
+.container-charges .container-two .status--pending {
+  color: #c5a605;
+  background: #fcf6dc;
+}
+
+.container-charges .container-two .status--paid {
+  color: #1fa7af;
+  background: #eef6f6;
+}
+
+.container-not-found-div {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 75vh;
+}
