@@ -1,0 +1,265 @@
+.container-signup {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+}
+
+@media screen and (max-width: 690px) {
+  .container-signup {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.container-left {
+  width: 40%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--soft-mint);
+}
+
+.container-left .container-stepper {
+  display: flex;
+  align-items: center;
+  width: 70%;
+  height: 40%;
+  gap: 8%;
+  margin-top: 15%;
+}
+
+.container-stepper .icons-steps {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 90%;
+  margin-top: 7rem;
+}
+
+.container-stepper .text-steps {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  height: 57%;
+  row-gap: 34%;
+}
+
+@media screen and (max-width: 690px) {
+  .container-left {
+    width: 100%;
+    align-items: flex-start;
+    justify-content: start;
+  }
+
+  .text-steps {
+    margin-top: -10rem;
+  }
+
+}
+
+.container-stepper .step {
+  display: flex;
+  flex-direction: column;
+}
+
+.step strong {
+  font-family: var(--primary-font);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: var(--buttons);
+}
+
+.step p {
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.8rem;
+  color: #3f3f55;
+}
+
+.progress-bar {
+  height: 25%;
+}
+
+.container-right {
+  width: 60%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+@media screen and (max-width: 690px) {
+  .container-right {
+    display: flex;
+    width: 100%;
+    margin-top: -15rem;
+  }
+}
+
+.container-form-title {
+  margin-top: 16rem;
+  margin-bottom: 10rem;
+}
+
+.container-form-title h1 {
+  color: var(--ink);
+  font-family: var(--primary-font);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 2.4rem;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 45%;
+  height: 51%;
+  margin-top: -5rem;
+  margin-bottom: 6rem;
+}
+
+@media screen and (max-width: 690px) {
+  .signup-form {
+    width: 65%;
+  }
+}
+
+.signup-form .boxes {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.signup-form label {
+  font-size: 1.4rem;
+}
+
+.signup-form input {
+  width: 100%;
+  font-weight: 400;
+  font-size: 1.6rem;
+  padding: 1rem;
+  border: 0.1vw solid #d0d5dd;
+  box-shadow: 0 0.1rem 0.2rem rgba(16, 24, 40, 0.05);
+  border-radius: 0.8rem;
+}
+
+.signup-form input.input-error {
+  border: 0.1vw solid #e70000;
+}
+
+/* .container-error-msg {
+  height: 1vh;
+  color: red;
+  font-family: var(--tertiary-font);
+  font-weight: 400;
+  font-size: 1.6rem;
+  margin-bottom: 3rem;
+} */
+
+.show-psswd-icon1,
+.show-psswd-icon2 {
+  position: absolute;
+  top: 4vh;
+  right: 1vw;
+  cursor: pointer;
+}
+
+.container-form-button {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.container-right button {
+  background: var(--buttons);
+  border-radius: 10px;
+  border: none;
+  padding: 0.4rem 4rem;
+  color: #f8f8f9;
+  cursor: pointer;
+  text-align: center;
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.8rem;
+}
+
+.container-span-redirect {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.8rem;
+}
+
+.span-login {
+  cursor: pointer;
+  text-decoration: underline;
+  color: var(--buttons);
+}
+
+.container-finished-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 60%;
+  height: 60%;
+  background-color: var(--soft-mint);
+  gap: 2.4rem;
+  border-radius: 30px;
+  margin-bottom: 3rem;
+  margin-top: 12rem;
+}
+
+.container-finished-box img {
+  width: 20%;
+}
+
+.container-finished-box h2 {
+  font-family: var(--primary-font);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--ink);
+}
+
+.btn-finished-box {
+  margin-bottom: 4rem;
+}
+
+.horizontal-progress {
+  display: flex;
+  width: 50%;
+  height: 10%;
+  justify-content: center;
+  gap: 1%;
+}
+
+.horizontal-progress img {
+  width: 25%;
+}
+
+.signup-form .error-box {
+  max-width: 25vw;
+  min-height: 2vh;
+  font-family: var(--tertiary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.4rem;
+  color: #e70000;
+}
+
+.container-form-button button {
+  width: 160px;
+  height: 33px;
+}

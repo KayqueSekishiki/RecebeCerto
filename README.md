@@ -1,36 +1,22 @@
-![](https://i.imgur.com/xG74tOh.png)
+# RecebeCerto
 
-# Desafio Final Módulo 5 - FRONTEND
+Painel web para organizar clientes e acompanhar cobranças: cadastro e edição de clientes, emissão de cobranças, controle de pagamentos e resumo de valores pendentes e vencidos.
 
-Este repositório deverá servir de base para ser realizado o fork para desenvolvimento da parte de **FRONTEND** do desafio.
+## Estado do projeto
 
-A URL deste repositório deverá ser entregue na plataforma de alunos da Cubos Academy na página da parte de FRONTEND do desafio.
+- O frontend React fica em `frontend/`.
+- A API foi reconstruída em `backend/` com Node.js, Express e PostgreSQL.
+- O projeto original apontava para uma API antiga da Heroku. A URL foi removida do frontend; use a API local ou configure `REACT_APP_API_URL`.
 
-A versão final do código de cada sprint deverá estar na branch principal do repositório e sim, a cada semana acumulará as alterações das sprints, portanto a segunda sobrescrevendo a primeira e assim por diante.
+Para iniciar, instale as dependências do repositório e use `npm start` para o frontend. A API tem instruções próprias em [backend/README.md](backend/README.md). Configure `frontend/.env` com `REACT_APP_API_URL=http://localhost:4000` quando precisar apontar para outro endereço.
 
----
-
-No fork de vocês, favor alterar este README para adicionar os links correspondentes para os seguintes itens:
-
-**Repositório de Backend**: https://api-trycatchers-cli.herokuapp.com/
-
-**Repositório de Frontend**: https://desafio05trycatchers.netlify.app
-
-**URL da aplicação funcionando**: 
+As cobranças guardam valores em centavos e pertencem a um cliente; clientes pertencem à conta autenticada. A API restringe cada conta aos próprios dados e armazena senhas como hashes.
 
 ---
 
-E os itens abaixo, que deverão ser preenchidos apenas após a finalização de todas as sprints do projeto: 
+## Escopo original do desafio Cubos Academy
 
-**Pull Request (PR) de Backend**: 
-
-**Pull Request (PR) de Frontend**: 
-
-Estes Pull Requests (PRs) deverão ser criados a partir da branch principal do fork correspondente de vocês daquela stack tendo como destino o repositório base da stack do desafio.
-
-Ou seja, o Pull Request de **FRONTEND** deverá ser criado a partir do fork de vocês desse repositório aqui, com destino a este repositório aqui.
-
-E portanto o Pull Request de **BACKEND** deverá ser criado a partir do fork de vocês do repositório base de BACKEND desse desafio, com destino ao [repositório base de BACKEND desse desafio](https://github.com/cubos-academy/back-integral-m05-t07).
+O material abaixo foi mantido como referência para as telas e regras de negócio herdadas do desafio.
 
 <b>[Figma Desafio M05 - Sprint 1](https://www.figma.com/file/Gpl5YlCj17jJ99dT3LqV6U/M05-SPRINT-01?node-id=410%3A47347)</b>
 

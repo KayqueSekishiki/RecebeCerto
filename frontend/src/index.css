@@ -1,0 +1,36 @@
+:root {
+  --buttons: #167d70;
+  --buttons-hover: #11675d;
+  --ink: #263b39;
+  --muted: #687b78;
+  --canvas: #f4f8f6;
+  --surface: #ffffff;
+  --line: #e2ebe7;
+  --soft-mint: #eaf4ef;
+  --soft-coral: #fff1e9;
+  --warning: #d39a2c;
+  --danger: #bd5b58;
+
+  --primary-font: "Montserrat", sans-serif;
+  --secondary-font: "Nunito", sans-serif;
+  --tertiary-font: "Inter", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+button {
+  all: unset;
+}
+
+label {
+  cursor: pointer;
+}

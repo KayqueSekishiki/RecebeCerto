@@ -1,0 +1,60 @@
+.aside {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 34px;
+  padding-top: 48px;
+
+  background-color: var(--surface);
+}
+
+.aside-block .image {
+  width: 36px;
+}
+
+.aside-block .span-block {
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.aside-block .span-block-selected {
+  color: var(--buttons);
+}
+
+.aside-section-selected {
+  position: absolute;
+  width: 3px;
+  height: 48px;
+  background-color: var(--buttons);
+}
+
+.aside-section-home {
+  top: 6vh;
+  left: 10vw;
+}
+
+.aside-section-customers {
+  top: 22vh;
+  left: 10vw;
+}
+
+.aside-section-charges {
+  top: 39vh;
+  left: 10vw;
+}
+
+.aside .aside-block {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+}

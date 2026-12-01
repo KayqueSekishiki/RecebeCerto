@@ -1,0 +1,266 @@
+.container-customers--details {
+  width: 100vw;
+  display: flex;
+  flex-direction: row;
+
+  background-color: #f8f8f9;
+}
+
+.container-customers--details .container-main {
+  width: 90vw;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5vh 9vw 2.5vh;
+  gap: 2vh;
+}
+
+.container-customers--details .container-one {
+  height: 8vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container-customers--details .leftside {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1vw;
+}
+
+.container-customers--details .leftside .image {
+  width: 2.5vw;
+}
+
+.container-customers--details .leftside .title {
+  font-family: var(--primary-font);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.6vw;
+  color: #3f3f55;
+}
+
+.customer-data-small-card {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 2vw;
+  border-radius: 2vw;
+}
+
+.small-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--primary-font);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.2vw;
+  margin-bottom: 2vw;
+}
+
+.edit-costumer-container-btn {
+  display: flex;
+  justify-content: center;
+
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.2vw;
+  color: var(--buttons);
+
+  padding: 0vh 3vw;
+  background-color: #f8f8f9;
+  border: 0.1vw solid #dedee9;
+  border-radius: 1vw;
+  gap: 1vw;
+
+  cursor: pointer;
+}
+
+.small-card-first-row {
+  width: 65%;
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.1vw;
+  color: #3f3f55;
+  margin-bottom: 0.5vh;
+}
+
+.small-card-second-row {
+  width: 65%;
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1vw;
+  margin-bottom: 6vh;
+}
+
+.big {
+  width: 35%;
+}
+
+.normal {
+  width: 30%;
+}
+
+.cpf {
+  padding-left: 0.5%;
+}
+
+.small-card-third-row {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.1vw;
+  align-items: center;
+  margin-bottom: 0.5vh;
+}
+
+.small-card-fourth-body {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.small-card-fourth-row {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1vw;
+}
+
+.large {
+  width: 21%;
+}
+
+.larger {
+  width: 18%;
+}
+
+.medium {
+  width: 15%;
+}
+
+.big-card {
+  height: 42vh;
+}
+
+.add-charge {
+  color: white;
+  background-color: var(--buttons);
+}
+
+.big-card-table-head {
+  width: calc(100%-0.8rem);
+  height: 8vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.1vw;
+  color: #3f3f55;
+  margin-bottom: 2vh;
+}
+
+.big-card-table-body {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.big-card-table-row {
+  height: 6vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--secondary-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1vw;
+  border-top: 0.1vw solid #eff0f6;
+  padding: 0 10px;
+}
+
+.container-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1vw;
+}
+
+.container-icons img {
+  width: 2vw;
+  cursor: pointer;
+}
+
+.container-title-normal {
+  display: flex;
+  gap: 1vw;
+}
+
+.a {
+  width: 16%;
+}
+
+.m {
+  width: 10%;
+}
+
+.v {
+  width: 10%;
+}
+
+.customer-data-small-card .status-all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  border-radius: 1vw;
+}
+
+.customer-data-small-card .status--overdue {
+  color: #971d1d;
+  background: #ffefef;
+}
+
+.customer-data-small-card .status--pending {
+  color: #c5a605;
+  background: #fcf6dc;
+}
+
+.customer-data-small-card .status--paid {
+  color: #1fa7af;
+  background: #eef6f6;
+}
+
+.b {
+  width: 20%;
+}
+
+.descrip {
+  padding-left: 1.5%;
+}
+
+.c {
+  width: 12%;
+}
+
+.f {
+  text-align: center;
+  width: 9%;
+}
+
+.center {
+  padding-left: 2%;
+}
