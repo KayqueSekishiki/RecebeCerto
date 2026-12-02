@@ -60,7 +60,7 @@ export default function ModalRegisterCustomer({ type }) {
         uf: clientData.uf || "",
       });
     }
-  }, []);
+  }, [clientData, setForm, type]);
 
   const handleClose = () => {
     setForm({});
@@ -201,7 +201,7 @@ export default function ModalRegisterCustomer({ type }) {
     if (type === "edit") {
       getCustomerById();
     }
-  }, []);
+  }, [getCustomerById, setAllErrorMessagesVoid, setErrorMessageUf, setForm, type]);
 
   async function searchCep(cep) {
     const digits = onlyDigits(cep);

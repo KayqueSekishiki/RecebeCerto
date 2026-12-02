@@ -44,7 +44,7 @@ export const Charges = () => {
 
   useEffect(() => {
     getAllCharges();
-  }, []);
+  }, [getAllCharges]);
 
   const applyChargeFilters = (searchValue = query, nextStatus = statusFilter) => {
     const normalizedQuery = searchValue.trim().toLowerCase();

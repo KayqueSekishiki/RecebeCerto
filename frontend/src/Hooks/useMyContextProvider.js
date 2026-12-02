@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import api from "../services/api";
 import { getItem } from "../Utils/storage";
@@ -62,16 +62,16 @@ export const useMyContextProvider = () => {
 
   const [showOnlyFilteredCharges, setshowOnlyFilteredCharges] = useState(false);
   const [showOnlyFilteredClients, setshowOnlyFilteredClients] = useState(false)
-  const setAllErrorMessagesVoid = async () => {
+  const setAllErrorMessagesVoid = useCallback(() => {
     setErrorMessageName("");
     setErrorMessageEmail("");
     setErrorMessageCpf("");
     setErrorMessagePhone("");
     setErrorMessagePassword("");
     setErrorMessageCep("");
-  };
+  }, []);
 
-  const getAllCharges = async () => {
+  const getAllCharges = useCallback(async () => {
     try {
       if (!token) return;
       if (showOnlyFilteredCharges) {
@@ -83,8 +83,8 @@ export const useMyContextProvider = () => {
     } catch (error) {
       console.log(error);
     }
-  };
-  const getAllClients = async () => {
+  }, [headers, showOnlyFilteredCharges, token]);
+  const getAllClients = useCallback(async () => {
     if (!token || showOnlyFilteredClients) return;
     try {
       const { data } = await api.get("/clients", {
@@ -98,15 +98,15 @@ export const useMyContextProvider = () => {
     } catch (error) {
       console.log(error);
     }
-  };
-  const getCustomerById = async () => {
+  }, [headers, showOnlyFilteredClients, token]);
+  const getCustomerById = useCallback(async () => {
     const selectedClientId = Number(getItem("client_id"));
     if (!token || !selectedClientId) return;
     const { data } = await api.get("/clients/" + selectedClientId, { headers });
     setClientData(data);
-  };
+  }, [headers, token]);
 
-  const getAllCustomerCharges = async () => {
+  const getAllCustomerCharges = useCallback(async () => {
     try {
       const selectedClientId = Number(getItem("client_id"));
       if (!token || !selectedClientId) return;
@@ -118,8 +118,8 @@ export const useMyContextProvider = () => {
     } catch (error) {
       console.log(error);
     }
-  };
-  const formatValues = (v) => {
+  }, [headers, token]);
+  const formatValues = useCallback((v) => {
     let localValues = v;
 
     localValues = localValues + "";
@@ -130,7 +130,7 @@ export const useMyContextProvider = () => {
       localValues = localValues.replace(/([0-9]{3}),([0-9]{2}$)/g, ".$1,$2");
     }
     return localValues;
-  };
+  }, []);
 
   return {
     navigate,

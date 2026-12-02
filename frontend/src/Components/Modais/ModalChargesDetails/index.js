@@ -9,9 +9,9 @@ export const ModalChargesDetails = ()=>{
         <div className="modal-charges-details">
             <div className="modal-charges-details-card">
                 <div className="charges-details-card-header">
-                    <img className="icon" src={ChargeIcon}/>
+                    <img className="icon" src={ChargeIcon} alt="" />
                     <h2>Detalhe da Cobrança</h2>
-                    <img className="charge-details-close-btn" src={Close} onClick={()=>setShowModalChargeDetails(false)}/>
+                    <img className="charge-details-close-btn" src={Close} alt="Fechar detalhes da cobrança" onClick={()=>setShowModalChargeDetails(false)}/>
                 </div>
 
                 <div className="card-body">

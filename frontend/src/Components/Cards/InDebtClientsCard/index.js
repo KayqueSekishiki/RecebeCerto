@@ -1,10 +1,9 @@
-import { useEffect } from "react";
 import { useMyContext } from "../../../Hooks/useMyContext";
 import "./styles.css";
 
 export const InDebtClientsCard = ({ image, chargeCount, expiredClients
 }) => {
-const{navigate, setClientsList, clienstList, setshowOnlyFilteredClients, expiredClientsList} = useMyContext()
+const { navigate, setshowOnlyFilteredClients } = useMyContext();
 
 
   const showOnlyInDebtClients = ()=>{

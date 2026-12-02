@@ -28,8 +28,7 @@ export const Customers = () => {
     modalType,
     setModalType,
     localClients,
-    getAllClients,
-    showOnlyFilteredClients
+    getAllClients
   } = useMyContext();
 
   const [sortDescending, setSortDescending] = useState(false);
@@ -40,7 +39,7 @@ export const Customers = () => {
 
   useEffect(() => {
     getAllClients();
-  }, []);
+  }, [getAllClients]);
 
   const hasOverdueCharge = (client) =>
     (client.charges || []).some(

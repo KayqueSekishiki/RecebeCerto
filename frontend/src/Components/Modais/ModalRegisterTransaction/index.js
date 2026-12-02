@@ -3,7 +3,7 @@ import Close from "../../../Assets/Modal_Close.svg";
 import Icon from "../../../Assets/Modal_Charges_Icon.svg";
 import GreyCheck from "../../../Assets/Checkbox_Grey.svg";
 import GreenCheck from "../../../Assets/Checkbox_Green.svg";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { useMyContext } from "../../../Hooks/useMyContext";
 import api from "../../../services/api.js";
 import { getItem } from "../../../Utils/storage";
@@ -43,7 +43,7 @@ export const ModalRegisterTransaction = ({ type }) => {
       ? selectedClient.name
       : "");
 
-  const getChargeInfos = async () => {
+  const getChargeInfos = useCallback(async () => {
     const { data } = await api.get("/charges", { headers });
     const infos = data.filter((charge) => charge.id === chargeId);
     setChargeData(infos[0]);
@@ -67,13 +67,13 @@ export const ModalRegisterTransaction = ({ type }) => {
     infos[0].status === "Pago"
       ? setPayedChargeCheck(true)
       : setPayedChargeCheck(false);
-  };
+  }, [chargeId, formatValues, headers, setChargeData]);
 
   useEffect(() => {
     if (type === "edit") {
       getChargeInfos();
     }
-  }, []);
+  }, [getChargeInfos, type]);
 
   useEffect(() => {
     if (type !== "register" || !selectedClientId) {
@@ -130,19 +130,13 @@ export const ModalRegisterTransaction = ({ type }) => {
       //     status: formEdit.status,
       //   });
     }
-  }, []);
+  }, [selectedClientId, setForm, type]);
 
   useEffect(() => {
-    setForm({
-      ...form,
-      status: payedChargeCheck ? "Pago" : "Pendente",
-    });
-
-    setFormEdit({
-      ...formEdit,
-      status: payedChargeCheck ? "Pago" : "Pendente",
-    });
-  }, [payedChargeCheck]);
+    const status = payedChargeCheck ? "Pago" : "Pendente";
+    setForm((currentForm) => ({ ...currentForm, status }));
+    setFormEdit((currentForm) => ({ ...currentForm, status }));
+  }, [payedChargeCheck, setForm]);
 
   const handleInput = (e) => {
     if (type === "register") {

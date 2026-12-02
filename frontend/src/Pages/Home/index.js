@@ -7,9 +7,7 @@ import OverdueChargesIcon from "../../Assets/Home_Overdue_Charges.svg";
 
 import { Aside } from "../../Components/Aside";
 import { ExpiredChargesCard } from "../../Components/Cards/ExpiredChargesCard";
-import { HighCard } from "../../Components/Cards/HighCard";
 import { InDebtClientsCard } from "../../Components/Cards/InDebtClientsCard";
-import { LargeCard } from "../../Components/Cards/LargeCard";
 import { PaidChargesCard } from "../../Components/Cards/PaidChargesCard";
 import { RegularClientsCard } from "../../Components/Cards/RegularClientsCard";
 import { SmallCard } from "../../Components/Cards/SmallCard";
@@ -74,27 +72,30 @@ export const Home = () => {
       }
     };
     getAllCharges()
-  }, [])
+  }, [headers])
 
 
   useEffect(() => {
     getAllClients()
-  }, [])
+  }, [getAllClients])
 
   useEffect(() => {
-    const onlyPaidClients = clientsList.filter((clients) => {
-      if (clients.charges.length > 0) {
-        return clients.charges.every((charge) => charge.status === "Pago")
-      }
-    })
+    const onlyPaidClients = clientsList.filter(
+      (client) =>
+        client.charges.length > 0 &&
+        client.charges.every((charge) => charge.status === "Pago")
+    );
     setPaidClientsList(onlyPaidClients);
 
-    const onlyExpiredClients = clientsList.filter((clients) => {
-      if (clients.charges.length > 0) {
-        return clients.charges.some((charge) => charge.status === "Pendente" && compareDateStatus(charge.expired_date) === "Vencida")
-      }
-    })
-    console.log(onlyExpiredClients);
+    const onlyExpiredClients = clientsList.filter(
+      (client) =>
+        client.charges.length > 0 &&
+        client.charges.some(
+          (charge) =>
+            charge.status === "Pendente" &&
+            compareDateStatus(charge.expired_date) === "Vencida"
+        )
+    );
     setExpiredClientsList([...onlyExpiredClients])
   }, [clientsList])
 

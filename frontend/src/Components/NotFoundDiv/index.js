@@ -6,9 +6,9 @@ export const NotFoundDiv = () => {
     return (
         <div className="not-found">
             <div className="container-small-icon">
-                <img src={SmallIcon} className="small-icon" />
+                <img src={SmallIcon} className="small-icon" alt="" />
             </div>
-            <img src={BigIcon} className="big-icon"/>
+            <img src={BigIcon} className="big-icon" alt="" />
             <p className="not-found-text">Nenhum resultado foi encontrado!</p>
             <div className="container-last-text">
                 <p>Verifique se a escrita está correta</p>

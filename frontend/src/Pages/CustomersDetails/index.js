@@ -25,11 +25,11 @@ export const CustomerDetails = () => {
 
   useEffect(() => {
     getCustomerById();
-  }, []);
+  }, [getCustomerById]);
 
   useEffect(() => {
     getAllCustomerCharges();
-  }, []);
+  }, [getAllCustomerCharges]);
 
   return (
     <div className="container-customers--details">
